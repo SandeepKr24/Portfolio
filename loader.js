@@ -1,3 +1,6 @@
+// Vercel Analytics queue; kept here because the CSP blocks inline scripts.
+window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+
 // Intro: types the hero name letter by letter, then flies it into the hero title.
 // Plays once per browser session; skipped for reduced motion, deep links and restored scroll.
 (function () {
